@@ -1,0 +1,73 @@
+{
+  "aplikasi": "Aplikasi Klinik Uji Sintetis (bukan data pasien asli)",
+  "skor": 34.5,
+  "kategori": "Risiko tinggi",
+  "temuan_prioritas": [
+    {
+      "domain": "Otorisasi",
+      "kontrol": "Perlindungan akses objek antar-pasien (IDOR/BOLA)",
+      "status": "Belum ada",
+      "rekomendasi": "Periksa otorisasi objek di server pada setiap permintaan data pasien."
+    },
+    {
+      "domain": "Autentikasi",
+      "kontrol": "MFA untuk akun admin/tenaga kesehatan",
+      "status": "Belum ada",
+      "rekomendasi": "Aktifkan MFA wajib untuk admin dan tenaga kesehatan."
+    },
+    {
+      "domain": "Pemantauan",
+      "kontrol": "Pencatatan akses rekam medis",
+      "status": "Belum ada",
+      "rekomendasi": "Catat siapa mengakses rekam medis apa dan kapan; pantau anomali."
+    },
+    {
+      "domain": "Operasional",
+      "kontrol": "Manajemen kerentanan dan pembaruan berkala",
+      "status": "Belum ada",
+      "rekomendasi": "Jadwalkan pemindaian kerentanan dan penambalan prioritas kritis."
+    },
+    {
+      "domain": "Operasional",
+      "kontrol": "Prosedur respons insiden keamanan",
+      "status": "Belum ada",
+      "rekomendasi": "Siapkan prosedur insiden, kontak penanggung jawab, dan simulasi."
+    },
+    {
+      "domain": "API",
+      "kontrol": "Pembatasan laju dan autentikasi API",
+      "status": "Belum ada",
+      "rekomendasi": "Beri autentikasi, rate limit, dan validasi skema pada API."
+    },
+    {
+      "domain": "Privasi",
+      "kontrol": "Kebijakan retensi dan penghapusan data",
+      "status": "Belum ada",
+      "rekomendasi": "Tetapkan masa simpan dan prosedur penghapusan data yang aman."
+    },
+    {
+      "domain": "Otorisasi",
+      "kontrol": "Pemisahan hak akses berbasis peran",
+      "status": "Sebagian",
+      "rekomendasi": "Terapkan hak akses minimum per peran dan tinjau berkala."
+    },
+    {
+      "domain": "Data",
+      "kontrol": "Enkripsi data saat disimpan",
+      "status": "Sebagian",
+      "rekomendasi": "Enkripsi basis data dan cadangan; kelola kunci secara terpisah."
+    },
+    {
+      "domain": "Aplikasi",
+      "kontrol": "Validasi unggahan berkas",
+      "status": "Sebagian",
+      "rekomendasi": "Batasi tipe/ukuran berkas, pindai malware, simpan di luar web root."
+    },
+    {
+      "domain": "Operasional",
+      "kontrol": "Cadangan data dan uji pemulihan",
+      "status": "Sebagian",
+      "rekomendasi": "Uji pemulihan cadangan secara berkala, bukan hanya membuat cadangan."
+    }
+  ]
+}
